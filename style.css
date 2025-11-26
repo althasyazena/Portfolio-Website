@@ -1,0 +1,1421 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400;500;600;700;800&display=swap');
+
+/* Base Style */
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Root Color */
+:root {
+    --bg-color: #B9EB00;
+    --second-bg-color: #FA4101;
+    --text-color: #fff;
+    --second-text-color: #000;
+    --main-color: #6220D9;
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+
+body {
+    background: #000;
+    color: var(--text-color);
+}
+
+section {
+    scroll-margin-top: 100px;
+}
+
+/* Header */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    padding: 2rem 9%;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    background-color: var(--bg-color);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+    height: 55px;
+    display: block;
+    cursor: default;
+}
+
+.navbar a {
+    font-size: 1.7rem;
+    color: var(--main-color);
+    margin-left: 4rem;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--second-bg-color);
+}
+
+/* Home */
+.home {
+    background: var(--text-color);
+    padding: 16rem 9% 10rem;
+}
+
+.portfolio-title {
+    font-family: "Baloo Bhai 2", cursive;
+    font-size: 28rem;
+    font-weight: bold;
+    text-align: center;
+    line-height: 0.8;
+}
+
+.portfolio-title .row {
+    display: flex;
+    justify-content: center;
+}
+
+.portfolio-title span {
+    font-family: "Baloo Bhai 2", cursive;
+    display: inline-block;
+    margin: 0 0.1rem;
+}
+
+.p {
+    color: var(--main-color);
+    transform: rotate(-10deg);
+}
+
+.o {
+    color: var(--bg-color);
+    transform: rotate(5deg);
+}
+
+.r {
+    color: var(--second-bg-color);
+    transform: rotate(-5deg);
+}
+
+.t {
+    color: var(--main-color);
+    transform: rotate(8deg);
+}
+
+.f {
+    color: var(--bg-color);
+    transform: rotate(-6deg);
+}
+
+.o2 {
+    color: var(--second-bg-color);
+    transform: rotate(7deg);
+}
+
+.l {
+    color: var(--main-color);
+    transform: rotate(-4deg);
+}
+
+.i {
+    color: var(--bg-color);
+    transform: rotate(5deg);
+}
+
+.o3 {
+    color: var(--second-bg-color);
+    transform: rotate(-8deg);
+}
+
+/* About */
+.about {
+    padding: 10rem 9%;
+    /* width: 100%; */
+    display: flex;
+    align-items: center;
+    /* tengah secara vertikal*/
+    justify-content: center;
+    /* tengah secara horizontal*/
+    background: var(--main-color);
+}
+
+.about-img img {
+    width: 30vw;
+    margin-right: 5rem;
+}
+
+.about-content {
+    margin-top: 2rem;
+}
+
+.about-content h3 {
+    font-size: 5rem;
+    font-weight: 700;
+}
+
+.about-content h1 {
+    font-size: 5.5rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.highlight-thasya {
+    background: var(--bg-color);
+    border-radius: 20px;
+    padding: 0 .4rem;
+}
+
+.highlight-red {
+    background: var(--second-bg-color);
+    border-radius: 10px;
+    padding: 0 .2rem;
+}
+
+.highlight-green {
+    background: var(--bg-color);
+    border-radius: 10px;
+    padding: 0 .2rem;
+}
+
+.about-content p {
+    max-width: 450px;
+    line-height: 1.8;
+    font-size: 1.8rem;
+}
+
+.about-info {
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.about-info .birthday img {
+    width: 170px;
+}
+
+.about-info .location img {
+    width: 199px;
+}
+
+.about-contact {
+    display: flex;
+}
+
+.about-img h2 {
+    margin-top: 20px;
+    margin-left: 1.1rem;
+    font-size: 3.4rem;
+    font-weight: 700;
+    color: var(--bg-color);
+}
+
+.about-contact {
+    display: flex;
+}
+
+.about-contact a img {
+    margin-top: 8px;
+    width: 65px;
+}
+
+.about-contact a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--text-color);
+    margin-right: -3rem;
+}
+
+.education {
+    background: var(--bg-color);
+    padding-top: 4rem;
+}
+
+.education h1 {
+    text-align: center;
+    margin-bottom: 4rem;
+    font-size: 4.6rem;
+}
+
+.highlight-purple {
+    background: var(--main-color);
+    border-radius: 20px;
+    padding: 0 1rem;
+}
+
+.education .edu-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 4.2rem;
+    padding-bottom: 4rem;
+}
+
+.education .edu-detail img {
+    width: 500px;
+}
+
+.left-image {
+    align-self: flex-start;
+    margin-left: 22rem;
+}
+
+.right-image {
+    align-self: flex-end;
+    margin-right: 22rem;
+}
+
+/* Skills */
+.skills {
+    text-align: center;
+    background: var(--text-color);
+    padding: 10rem 9%;
+}
+
+.skills-title {
+    text-align: center;
+    margin-bottom: 5rem;
+    font-size: 3.8rem;
+    display: inline-block;
+    background-color: var(--main-color);
+    color: #fff;
+    padding: 10px 28px;
+    /* border-radius: 6px; */
+    position: relative;
+    z-index: 1;
+    box-shadow: -12px -12px 0px var(--second-bg-color), 12px 12px 0px var(--bg-color);
+}
+
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.skills-box {
+    flex: 1 1 25rem;
+    padding: 3rem 2rem 4rem;
+    border-radius: 2rem;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* Efek hover */
+.skills-box:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Efek untuk icon (emoji) biar goyang dikit */
+.skills-box:hover h1 {
+    animation: bounce 0.6s ease;
+}
+
+/* Keyframes bounce */
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+
+    30% {
+        transform: translateY(-8px);
+    }
+
+    60% {
+        transform: translateY(4px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+.skills-box.red {
+    background: var(--second-bg-color)
+}
+
+.skills-box.purple {
+    background: var(--main-color);
+}
+
+.skills-box.green {
+    background: var(--bg-color)
+}
+
+.skills-box h1 {
+    font-size: 7rem;
+}
+
+.skills-box h3 {
+    font-size: 2.6rem;
+}
+
+.skills-box p {
+    font-size: 1.8rem;
+    margin: 1rem 0 3rem;
+}
+
+/* Competition Experience */
+.competition {
+    text-align: center;
+    padding: 8rem 9%;
+    background: var(--second-bg-color);
+}
+
+.competition-title {
+    font-size: 3.2rem;
+    margin-bottom: 2rem;
+    color: var(--text-color);
+}
+
+.competition-carousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    width: 900px;
+    /* bukan max-width, tapi fix viewport carousel */
+    margin: 0 auto;
+}
+
+.cards {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    transition: transform 0.5s ease;
+    padding: 0;
+    margin: 0;
+    width: max-content;
+    /* penting biar clone bisa nambah panjang */
+}
+
+.card {
+    flex: 0 0 250px;
+    height: 350px;
+    background: #6b46c1;
+    color: white;
+    border-radius: 1rem;
+    padding: 1rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: .8rem;
+    margin-bottom: .5rem;
+}
+
+.card h3 {
+    font-size: 1.6rem;
+}
+
+.card p {
+    font-size: 1.2rem;
+}
+
+/* Projects */
+
+.project {
+    background: #fff;
+}
+
+.project-content {
+    padding: 12rem 9% 4rem;
+}
+
+.project-title {
+    font-family: "Baloo Bhai 2", cursive;
+    font-size: 18rem;
+    font-weight: bold;
+    text-align: center;
+    line-height: 0.8;
+    padding-bottom: 2rem;
+}
+
+.project-title .row {
+    display: flex;
+    justify-content: center;
+}
+
+.project-title span {
+    font-family: "Baloo Bhai 2", cursive;
+    display: inline-block;
+    margin: 0 0.1rem;
+}
+
+.l {
+    color: var(--main-color);
+    transform: rotate(-10deg);
+}
+
+.a {
+    color: var(--bg-color);
+    transform: rotate(5deg);
+}
+
+.t {
+    color: var(--second-bg-color);
+    transform: rotate(-5deg);
+}
+
+.e {
+    color: var(--main-color);
+    transform: rotate(8deg);
+}
+
+.s {
+    color: var(--bg-color);
+    transform: rotate(-6deg);
+}
+
+.t2 {
+    color: var(--second-bg-color);
+    transform: rotate(7deg);
+}
+
+.p {
+    color: var(--main-color);
+    transform: rotate(-4deg);
+}
+
+.r {
+    color: var(--bg-color);
+    transform: rotate(5deg);
+}
+
+.o {
+    color: var(--second-bg-color);
+    transform: rotate(-8deg);
+}
+
+.j {
+    color: var(--main-color);
+    transform: rotate(5deg);
+}
+
+.e2 {
+    color: var(--bg-color);
+    transform: rotate(5deg);
+}
+
+.c {
+    color: var(--second-bg-color);
+    transform: rotate(-8deg);
+}
+
+.t3 {
+    color: var(--main-color);
+    transform: rotate(-8deg);
+}
+
+/* Container grid */
+.portfolio-container {
+    display: flex;
+    flex-wrap: wrap;
+    /* biar kalo mentok dia turun ke bawah */
+    gap: 40px;
+    /* kasih jarak antar card */
+    justify-content: center;
+    /* biar rata tengah */
+    padding: 6rem 9%;
+    background: var(--main-color);
+}
+
+
+/* Box project */
+.portfolio-container .portfolio-box {
+    border-radius: 1.5rem;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    width: 320px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Gambar di dalam card */
+.portfolio-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Layer info */
+.portfolio-box .portoflio-layer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(rgba(0, 0, 0, .1), var(--second-bg-color));
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0%;
+    transform: translateY(100%);
+    transition: .5s ease;
+}
+
+.portfolio-box:hover .portoflio-layer {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* Hover efek */
+.portfolio-box:hover {
+    transform: scale(1.05);
+    /* card nya ikut zoom */
+    box-shadow: 0 0 15px var(--main-color),
+        0 0 30px var(--main-color);
+}
+
+.portfolio-box:hover img {
+    transform: scale(1.1);
+    /* gambar zoom dikit biar lebih dramatis */
+}
+
+.portfolio-box:hover .portoflio-layer {
+    transform: translateY(0);
+}
+
+/* Text */
+.portoflio-layer h4 {
+    font-size: 2rem;
+    color: #fff;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.5s ease;
+}
+
+.portoflio-layer p {
+    font-size: 1.2rem;
+    margin: .3rem 0 1rem;
+    color: #fff;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.5s ease;
+}
+
+.portoflio-layer:hover h4 {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.2s;
+}
+
+.portoflio-layer:hover p {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.4s;
+}
+
+.portoflio-layer a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 4rem;
+    height: 4rem;
+    background: var(--text-color);
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+.portoflio-layer a:hover {
+    animation: swing 0.6s ease;
+}
+
+@keyframes swing {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(10deg);
+    }
+
+    50% {
+        transform: rotate(-10deg);
+    }
+
+    75% {
+        transform: rotate(5deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+.portoflio-layer i {
+    font-size: 1.6rem;
+    color: var(--bg-color);
+}
+
+/* Contact Section */
+.contact {
+    padding: 5rem 9%;
+    background: var(--text-color);
+}
+
+.contact-title {
+    text-align: center;
+    margin-bottom: 5rem;
+    font-size: 3.4rem;
+    display: inline-block;
+    background-color: var(--main-color);
+    color: #fff;
+    padding: 10px 28px;
+    /* border-radius: 6px; */
+    position: relative;
+    z-index: 1;
+    box-shadow: -12px -12px 0px var(--second-bg-color), 12px 12px 0px var(--bg-color);
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+    align-items: flex-start;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.contact-info .info-card {
+    background: var(--main-color);
+    padding: 2rem;
+    border-radius: 1rem;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.contact-info .info-card i {
+    font-size: 2.5rem;
+    color: var(--main-color);
+    margin-bottom: 1rem;
+}
+
+.contact-info .info-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: .5rem;
+}
+
+.contact-info .info-card p {
+    font-size: 1.4rem;
+    color: var(--text-color);
+}
+
+.contact-info .info-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.contact-form {
+    display: grid;
+    background: var(--bg-color);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form .input-box {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.contact-form .input-box input::placeholder,
+.contact-form textarea::placeholder {
+    color: var(--text-color);
+}
+
+.contact-form .input-box input,
+.contact-form textarea {
+    flex: 1;
+    padding: 1.2rem;
+    font-size: 1.5rem;
+    border-radius: .8rem;
+    border: none;
+    background: var(--second-bg-color);
+    color: var(--text-color);
+    outline: none;
+}
+
+.contact-form textarea {
+    grid-column: 1 / -1;
+    /* biar ambil full 2 kolom */
+    resize: none;
+    height: 150px;
+    margin-bottom: 15px;
+}
+
+.contact-form .btn {
+    margin-top: 1rem;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 2rem;
+    background: var(--main-color);
+    color: #fff;
+    font-size: 1.6rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-form .btn:hover {
+    background: #4444ff;
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    background: var(--main-color);
+    justify-content: space-between;
+    padding: 2rem 9%;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footer-text {
+    font-size: 1.6rem;
+}
+
+.footer-icon a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--bg-color);
+    padding: .8rem;
+    border-radius: .8rem;
+    transition: .5s ease;
+
+}
+
+.footer-icon a:hover {
+    box-shadow: 0 0 1rem var(--main-color);
+}
+
+.footer-icon a i {
+    font-size: 2.4rem;
+    color: var(--second-bg-color);
+}
+
+/* BREAKPOINTS */
+@media (max-width: 1200px) {
+    html {
+        font-size: 55%;
+    }
+}
+
+@media (max-width: 991px) {
+    .header {
+        padding: 2rem 6%;
+    }
+
+    .skills {
+        padding-bottom: 7rem;
+    }
+
+    .project-title {
+        padding-bottom: 6rem;
+    }
+
+    .footer {
+        padding: 2rem 3%;
+    }
+}
+
+@media (max-width: 768px) {
+    #menu-icon {
+        display: block;
+    }
+
+    .navbar {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--bg-color);
+        box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .2);
+        border-top: .1rem solid rgba(0, 0, 0, .2);
+        padding: 1rem 3%;
+        display: none;
+    }
+
+    .navbar.active {
+        display: block;
+    }
+
+    .navbar a {
+        display: block;
+        margin: 3rem 0;
+        font-size: 2rem;
+    }
+
+    .home {
+        flex-direction: column;
+    }
+
+    .about {
+        padding: 6rem 5%;
+        /* width: 100%; */
+        display: flex;
+        align-items: center;
+        /* tengah secara vertikal*/
+        justify-content: center;
+        /* tengah secara horizontal*/
+        background: var(--main-color);
+    }
+
+    .about-img img {
+        width: 40vw;
+        margin-right: 5rem;
+    }
+
+    /* .about-content { margin-top: 2rem; } */
+
+    .about-content h3 {
+        font-size: 3rem;
+    }
+
+    .about-content h1 {
+        font-size: 3.6rem;
+    }
+
+    .about-content p {
+        font-size: 1.6rem;
+        max-width: 100%;
+        /* full lebar */
+    }
+
+    .about-info .birthday img {
+        width: 150px;
+    }
+
+    .about-info .location img {
+        width: 179px;
+    }
+
+    .about-contact {
+        display: flex;
+    }
+
+    .about-img h2 {
+        margin-top: 10px;
+        margin-left: 1.1rem;
+        font-size: 2.8rem;
+        font-weight: 700;
+        color: var(--bg-color);
+    }
+
+    .about-contact {
+        display: flex;
+    }
+
+    .about-contact a img {
+        margin-top: 8px;
+        width: 45px;
+    }
+
+    .about-contact a {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+        color: var(--text-color);
+        margin-right: -3rem;
+    }
+
+    .competition {
+        padding: 6rem 5%;
+    }
+
+    .competition-title {
+        font-size: 2.4rem;
+    }
+
+    .competition-carousel {
+        width: 100%;
+        max-width: 600px;
+        /* biar nggak kepanjangan */
+    }
+
+    .cards {
+        gap: 15px;
+    }
+
+    .card {
+        flex: 0 0 200px;
+        /* lebih kecil daripada 250px */
+        height: 300px;
+    }
+
+    .card img {
+        height: 160px;
+    }
+
+    .card h3 {
+        font-size: 1.4rem;
+    }
+
+    .card p {
+        font-size: 1rem;
+    }
+
+    .portfolio-container {
+        gap: 20px;
+        /* jarak antar card diperkecil */
+        padding: 4rem 5% 2rem;
+        /* padding lebih sempit */
+    }
+
+    .portfolio-container .portfolio-box {
+        width: 100%;
+        /* card full lebar container */
+        max-width: 280px;
+        /* tapi dibatasi biar ga terlalu lebar */
+    }
+
+    .portoflio-layer h4 {
+        font-size: 1.6rem;
+    }
+
+    .portoflio-layer p {
+        font-size: 1rem;
+    }
+
+    .portoflio-layer a {
+        width: 3.5rem;
+        height: 3.5rem;
+    }
+
+    .portoflio-layer i {
+        font-size: 1.4rem;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        /* dari 2 kolom jadi 1 kolom */
+        gap: 2rem;
+    }
+
+    .contact-title {
+        font-size: 2.6rem;
+        padding: 8px 20px;
+    }
+
+    .contact-info .info-card h3 {
+        font-size: 1.4rem;
+    }
+
+    .contact-info .info-card p {
+        font-size: 1.2rem;
+    }
+
+    .contact-form .input-box {
+        flex-direction: column;
+        /* input nama & email jadi vertikal */
+    }
+
+    .contact-form .input-box input {
+        width: 100%;
+    }
+}
+
+@media (max-width: 450px) {
+    /* html {
+        font-size: 40%;
+    } */
+
+    .about {
+        flex-direction: column;
+        /* dari row jadi kolom */
+        text-align: center;
+        /* rata tengah biar rapih */
+        padding: 4rem 5%;
+    }
+
+    .about-img img {
+        width: 60vw;
+        /* lebih kecil biar pas */
+        margin: 0 auto 2rem;
+        /* center & kasih jarak bawah */
+    }
+
+    .about-content h3 {
+        font-size: 2.4rem;
+    }
+
+    .about-content h1 {
+        font-size: 2.8rem;
+        line-height: 1.2;
+    }
+
+    .about-content p {
+        font-size: 1.4rem;
+        line-height: 1.6;
+        max-width: 100%;
+    }
+
+    .about-info {
+        flex-direction: column;
+        /* info birthday & location ditumpuk */
+        align-items: center;
+        gap: 1.5rem;
+    }
+
+    .about-info .birthday img,
+    .about-info .location img {
+        width: 140px;
+        /* dikecilin dikit */
+    }
+
+    .about-img h2 {
+        margin: 1rem 0 0;
+        font-size: 2.2rem;
+    }
+
+    .about-contact {
+        justify-content: center;
+        /* icon sosmed ke tengah */
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-top: 1.5rem;
+    }
+
+    .about-contact a img {
+        width: 40px;
+        /* icon lebih kecil */
+        margin-top: 0;
+    }
+
+    .about-contact a {
+        margin-right: 0;
+        /* reset margin negatif */
+    }
+
+    .education h1 {
+        font-size: 2.6rem;
+        /* kecilin biar muat */
+        margin-bottom: 2rem;
+    }
+
+    .education .edu-detail {
+        gap: 2rem;
+        padding-bottom: 2rem;
+    }
+
+    .education .edu-detail img {
+        width: 100%;
+        /* biar otomatis ngepas layar */
+        max-width: 320px;
+        /* batas aman */
+    }
+
+    .left-image,
+    .right-image {
+        align-self: center;
+        /* biar gambar di tengah */
+        margin: 0 auto;
+        /* hapus margin besar */
+    }
+
+    .skills {
+        padding: 5rem 5%;
+    }
+
+    .skills-title {
+        font-size: 2.2rem;
+        padding: 6px 16px;
+        margin-bottom: 3rem;
+        box-shadow: -6px -6px 0px var(--second-bg-color), 6px 6px 0px var(--bg-color);
+    }
+
+    .skills-container {
+        gap: 1.5rem;
+        flex-direction: column;
+        /* biar stack ke bawah */
+        align-items: center;
+    }
+
+    .skills-box {
+        flex: 1 1 100%;
+        padding: 2rem 1.5rem 3rem;
+        border-radius: 1.2rem;
+    }
+
+    .skills-box h1 {
+        font-size: 4rem;
+    }
+
+    .skills-box h3 {
+        font-size: 1.8rem;
+    }
+
+    .skills-box p {
+        font-size: 1.4rem;
+        margin: 0.8rem 0 2rem;
+    }
+
+    .competition {
+        padding: 4rem 2rem;
+        /* padding lebih kecil */
+    }
+
+    .competition-title {
+        font-size: 2.2rem;
+        /* lebih kecil biar muat */
+        text-align: center;
+        /* biar rapi di layar sempit */
+    }
+
+    .competition-carousel {
+        max-width: 100%;
+        /* full width biar pas */
+    }
+
+    .project-title {
+        font-size: 12rem;
+        /* dikecilin biar muat di HP */
+        line-height: 1;
+        /* biar ga terlalu rapet */
+        padding-bottom: 1rem;
+    }
+
+    .project-title span {
+        margin: 0 0.05rem;
+        /* spacing huruf dikit aja */
+    }
+}
+
+@media (max-width: 356px) {
+
+    /* Header */
+    .header {
+        padding: 1rem 5%;
+    }
+
+    .logo img {
+        height: 40px;
+    }
+
+    .navbar a {
+        font-size: 1.4rem;
+        margin-left: 2rem;
+    }
+
+    /* Home */
+    .home {
+        padding: 12rem 5% 6rem;
+    }
+
+    .portfolio-title {
+        font-size: 14rem;
+        line-height: 1;
+    }
+
+    /* About */
+    .about {
+        flex-direction: column;
+        padding: 5rem 5%;
+        text-align: center;
+    }
+
+    .about-img img {
+        width: 70vw;
+        margin: 0 auto 2rem;
+    }
+
+    .about-content h3 {
+        font-size: 2rem;
+    }
+
+    .about-content h1 {
+        font-size: 2.4rem;
+        line-height: 1.2;
+    }
+
+    .about-content p {
+        font-size: 1.4rem;
+    }
+
+    .about-info {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .about-info .birthday img,
+    .about-info .location img {
+        width: 120px;
+    }
+
+    .about-img h2 {
+        font-size: 2rem;
+    }
+
+    .about-contact a img {
+        width: 35px;
+    }
+
+   /* Education */
+.education h1 {
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+}
+
+.education .edu-detail img {
+    width: 100%;
+    max-width: 260px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.education .edu-detail img:hover {
+    transform: scale(1.05) rotate(1deg);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.left-image,
+.right-image {
+    align-self: center;
+    margin: 0 auto;
+}
+
+
+
+    /* Skills */
+    .skills {
+        padding: 4rem 5%;
+    }
+
+    .skills-title {
+        font-size: 2rem;
+        padding: 6px 12px;
+        margin-bottom: 2rem;
+        box-shadow: -4px -4px 0px var(--second-bg-color), 4px 4px 0px var(--bg-color);
+    }
+
+    .skills-container {
+        gap: 1rem;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skills-box {
+        padding: 1.5rem;
+        border-radius: 1rem;
+    }
+
+    .skills-box h1 {
+        font-size: 3.2rem;
+    }
+
+    .skills-box h3 {
+        font-size: 1.6rem;
+    }
+
+    .skills-box p {
+        font-size: 1.2rem;
+    }
+
+    /* Competition */
+    .competition {
+        padding: 3rem 1rem;
+    }
+
+    .competition-title {
+        font-size: 1.8rem;
+    }
+
+    .competition-carousel {
+        max-width: 100%;
+    }
+
+    /* Projects */
+    .project-title {
+        font-size: 9rem;
+        line-height: 1;
+    }
+
+    .project-title span {
+        margin: 0 0.05rem;
+    }
+
+    .portfolio-container {
+        gap: 20px;
+        padding: 3rem 5% 1rem;
+    }
+
+    .portfolio-container .portfolio-box {
+        width: 260px;
+    }
+
+    /* Contact */
+    .contact {
+        padding: 3rem 5%;
+    }
+
+    .contact-title {
+        font-size: 2.2rem;
+        padding: 6px 14px;
+        margin-bottom: 2rem;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .contact-form .input-box {
+        flex-direction: column;
+    }
+
+    .contact-form .input-box input,
+    .contact-form textarea {
+        font-size: 1.2rem;
+    }
+
+    .contact-form .btn {
+        font-size: 1.4rem;
+        padding: 0.8rem 1.6rem;
+    }
+
+    /* Footer */
+    .footer {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .footer-text {
+        font-size: 1.2rem;
+    }
+
+    .footer-icon a i {
+        font-size: 2rem;
+    }
+}
