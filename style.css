@@ -30,6 +30,7 @@ html {
 body {
     background: #000;
     color: var(--text-color);
+    overflow-x: hidden;
 }
 
 section {
@@ -49,6 +50,12 @@ section {
     z-index: 100;
     background-color: var(--bg-color);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#menu-icon {
+    display: none;
+    font-size: 3.4rem;
+    color: var(--second-bg-color);
 }
 
 .logo img {
@@ -153,6 +160,11 @@ section {
 .about-img img {
     width: 30vw;
     margin-right: 5rem;
+    transition: 0.25s ease;
+}
+
+.about-img img:hover {
+    transform: translateY(-6px) rotate(-3deg) scale(.9);
 }
 
 .about-content {
@@ -184,8 +196,9 @@ section {
 
 .highlight-green {
     background: var(--bg-color);
+    color: var(--main-color);
     border-radius: 10px;
-    padding: 0 .2rem;
+    padding: 0 .6rem;
 }
 
 .about-content p {
@@ -236,6 +249,12 @@ section {
     text-decoration: none;
     color: var(--text-color);
     margin-right: -3rem;
+
+    transition: 0.25s ease;
+}
+
+.about-contact a:hover {
+    transform: translateY(-6px) rotate(-3deg) scale(.9);
 }
 
 .education {
@@ -269,11 +288,21 @@ section {
 .left-image {
     align-self: flex-start;
     margin-left: 22rem;
+    transition: 0.25s ease;
+}
+
+.left-image:hover {
+    transform: translateY(-6px) rotate(-3deg) scale(.9);
 }
 
 .right-image {
     align-self: flex-end;
     margin-right: 22rem;
+    transition: 0.25s ease;
+}
+
+.right-image:hover {
+    transform: translateY(-6px) rotate(3deg) scale(.9);
 }
 
 /* Skills */
@@ -374,12 +403,12 @@ section {
 /* Competition Experience */
 .competition {
     text-align: center;
-    padding: 8rem 9%;
+    padding: 2rem 9% 6rem;
     background: var(--second-bg-color);
 }
 
 .competition-title {
-    font-size: 3.2rem;
+    font-size: 4.2rem;
     margin-bottom: 2rem;
     color: var(--text-color);
 }
@@ -1282,28 +1311,28 @@ section {
         width: 35px;
     }
 
-   /* Education */
-.education h1 {
-    font-size: 2.2rem;
-    margin-bottom: 2rem;
-}
+    /* Education */
+    .education h1 {
+        font-size: 2.2rem;
+        margin-bottom: 2rem;
+    }
 
-.education .edu-detail img {
-    width: 100%;
-    max-width: 260px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
+    .education .edu-detail img {
+        width: 100%;
+        max-width: 260px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
 
-.education .edu-detail img:hover {
-    transform: scale(1.05) rotate(1deg);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
-}
+    .education .edu-detail img:hover {
+        transform: scale(1.05) rotate(1deg);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    }
 
-.left-image,
-.right-image {
-    align-self: center;
-    margin: 0 auto;
-}
+    .left-image,
+    .right-image {
+        align-self: center;
+        margin: 0 auto;
+    }
 
 
 

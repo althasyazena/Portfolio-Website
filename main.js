@@ -6,6 +6,13 @@ menuIcon.onclick = () => {
     navbar.classList.toggle('active')
 }
 
+let navLinks = document.querySelectorAll('.navbar a');
+navLinks.forEach(link => {
+    link.onclick = () => {
+        navbar.classList.remove('active');
+    };
+});
+
 const cardsContainer = document.querySelector(".cards");
 let cards = document.querySelectorAll(".card");
 
@@ -44,4 +51,3 @@ function autoSlide() {
 updateCarousel(false);
 
 setInterval(autoSlide, 3000);
-
